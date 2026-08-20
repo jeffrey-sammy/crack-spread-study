@@ -1,0 +1,12 @@
+SELF-TEST PASS: engine and state machine match hand-computed answers
+
+--- design period (in-sample) ---
+2010-2018 (IS)          2259d  Sharpe   0.50  maxDD  -20.77 $/bbl  trades  44  hit  72.7%  avg hold  16.8d
+
+--- the ONE evaluation run (reported regardless of outcome) ---
+2019-present (OOS)      1902d  Sharpe   0.77  maxDD  -39.87 $/bbl  trades  44  hit  77.3%  avg hold  14.8d
+2019-2021                758d  Sharpe   1.16  maxDD   -8.83 $/bbl  trades  19  hit  78.9%  avg hold  14.1d
+2022-present            1144d  Sharpe   0.69  maxDD  -39.87 $/bbl  trades  25  hit  76.0%  avg hold  15.3d
+
+verdict vs pre-registered criteria: SUPPORTED
+equity chart saved: equity.png
